@@ -6,10 +6,24 @@
     <meta name="theme-color" content="#0a0a0a" />
     <link rel="manifest" href="/party/manifest.json" />
     <link rel="apple-touch-icon" href="/party/icon-192.png" />
+    <!-- OGP -->
+    <meta property="og:title" content="パーティー | えぐしゅぎ ラボ" />
+    <meta property="og:description" content="みんなで遊べるマルチプレイヤーパーティーゲーム" />
+    <meta property="og:image" content="/party/og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="パーティー | えぐしゅぎ ラボ" />
+    <meta name="twitter:description" content="みんなで遊べるマルチプレイヤーパーティーゲーム" />
+    <meta name="twitter:image" content="/party/og-image.png" />
+    <meta name="description" content="みんなで遊べるマルチプレイヤーパーティーゲーム" />
     <title>パーティー</title>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- サービスワーカー登録 -->
+    <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/party/sw.js')}</script>
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "YOUR_CF_ANALYTICS_TOKEN"}'></script>
   </body>
 </html>
